@@ -12,6 +12,13 @@ function openResume(){
   document.body.style.overflow = "hidden";
 }
 
+function downloadResume(){
+  const link = document.createElement("a");
+  link.href = "Assets/Kushagra_Singh.pdf";
+  link.download = "Kushagra_Singh.pdf";
+  link.click();
+}
+
 function closeResume(){
   document.getElementById("resumeModal").style.display = "none";
   document.body.style.overflow = "auto";
